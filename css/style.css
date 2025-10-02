@@ -1,0 +1,870 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Heebo:wght@100..900&family=Sora:wght@100..800&display=swap');
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Sora", sans-serif!important;
+}
+.container-small{
+  padding: 0 84px;
+}
+.navpadding{
+  padding: 0px!important;
+}
+header{
+ padding: 21px 0;
+ border-bottom: 1.05px solid #D9D9D9;
+}
+.nav-link{
+  padding: 0px 42px 0px 0px!important;
+  line-height: 26px!important;
+  color: #353639!important;
+}
+.navbar-nav li:nth-child(1) .nav-link{
+  padding-left: 40.9px!important;
+}
+.navbar-nav li:nth-child(5) .nav-link{
+  padding-right: 40.9px!important;
+}
+.dropdown-toggle::after{
+  display: none !important;
+}
+.fa-angle-down:before{
+  width: 6.3px;
+  height: 3.15px;
+  color: #353639;
+}
+.icon{
+  padding-right: 31.5px;
+}
+.icon:nth-child(3){
+  padding-right: 0px;
+}
+.bg-color{
+  background-color: #1DA7FB;
+  width: 25.2px;
+  height: 25.2px;
+  border-radius: 47.25px;
+  transform: translate(-57%, -20%) !important;
+}
+.bagetxt{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25.2px;
+  color: #fff;
+  font-family: "Heebo", sans-serif!important;
+  font-size: 10.5px;
+}
+.banner{
+  font-family: "Figtree", sans-serif!important;
+  height: 861px;
+  text-transform: uppercase;
+  background: url(../images/banner-bg-imgs/vaccine-desktop.png) left top 30.35px no-repeat, url(../images/banner-bg-imgs/mask-desktop.png) left top 365.3px no-repeat, url(../images/banner-bg-imgs/medicine.png) right top 466.1px no-repeat;
+}
+.btnshop, .btnabout{
+  text-transform: uppercase;
+  font-family: "Figtree", sans-serif!important;
+  font-weight: 500!important;
+  font-size: 14px!important;
+  line-height: 21px!important;
+  letter-spacing: 2.1px!important;
+}
+.bannertxt{
+  background: url(../images/banner-bg-imgs/bannertxt.png);
+  margin: 0 auto;
+  width: 638.4px;
+  height: 546px;
+  position: relative;
+}
+.btnshop{
+  background-color: #1DA7FB!important;
+  padding: 15.75px 42px!important;
+  border-radius: 5.25px!important;
+  color: #fff!important;
+}
+.btnabout{
+  border: 1.05px solid #353639!important;
+  border-radius: 5.25px!important;
+  padding: 15.75px 42px!important;
+  margin-left: 15.75px!important;
+}
+.tabletimg{
+  position: absolute;
+  width: 156.45px;
+  height: 203.7px;
+  top: 15%;
+  left: 81%;
+}
+.bannercontent{
+  padding: 108.85px 0;
+}
+.bannercontent p{
+  font-size: 18px;
+  line-height: 27.3px;
+  font-weight: 400;
+  letter-spacing: 0%;
+  margin-bottom: 0rem!important;
+  color: #444444;
+}
+.feature{
+  background-image: url(../images/feature-img.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 163.8px;
+}
+.overlay{
+background-color: #1D1D1D;
+height: 100%;
+opacity: 90%;
+z-index: -1;
+overflow: hidden;
+}
+.box{
+  border-right: 2.1px solid #fff;
+  height: 163.8px;
+  padding: 42px 0 42px 84px!important;
+  gap: 10.5px;
+}
+.box:nth-child(3){
+  padding: 42px 0 42px 47.25px!important;
+}
+.bluebg{
+background-color: #1DA7FB;
+  opacity: 1;
+}
+.box h2{
+  font-size: 24px;
+  line-height: 38px;
+  letter-spacing: -1.05px;
+  font-weight: 400;
+  color: #fff;
+}
+.box p{
+  font-family: "Figtree", sans-serif!important;
+  font-size: 18px;
+  line-height: 25.2px;
+  letter-spacing: 0%;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 0px;
+}
+
+.container-fluid{
+  padding: 0px!important;
+}
+.review{
+  padding: 28.35px 0px!important;
+  border-bottom: 1.05px solid #D9D9D9;
+}
+.iconcontent{
+  display: flex;
+  align-items: center;
+}
+.heading{
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: -1.05px;
+  color: #1A1A1A;
+  font-weight: 400;
+  margin-bottom: 0px!important;
+}
+.centeralign{
+  align-items: center;
+}
+
+.shopboxone{
+  background-color: #F3F5F5;
+  background-image:url(../images/stethoscopes.png);
+  background-repeat: no-repeat;
+  background-position: right;
+}
+.shopboxtxt{
+  padding: 79.1px 0 66.74px 46.1px;
+}
+.shopboxtxt p{
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 41.71px;
+  letter-spacing: -1.1px;
+  color: #1DA7FB;
+}
+.shopboxtxt h2{
+  font-size:33.6px;
+  font-weight: 400;
+  line-height: 39.9px;
+  letter-spacing: -0.55px;
+  color: #1A1A1A;
+}
+.visitstore{
+  font-family: "Figtree", sans-serif!important;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21.95px;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  text-decoration-skip-ink: auto;
+  color: #1DA7FB;
+}
+.shopboxtwo{
+  background-color: #F4F5F7;
+  background-image:url(../images/thermometers.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-top: 40.51px;
+}
+.shopboxtxt2{
+  text-align: end;
+  padding: 197.57px 23.05px 42.74px 111.96px;
+}
+.shopboxtxt2 h2{
+ 
+  font-weight: 400;
+  letter-spacing: -0.55px;
+  color: #1A1A1A;
+  font-size: 24px;
+  line-height: 33.6px;
+  letter-spacing: -0.55px;
+  text-align: right;
+  vertical-align: middle;
+  text-transform: capitalize;
+
+}
+.shopboxthree{
+  background-color: #7dbae7;
+  ;
+  background-image:url(../images/medical-supplies.png);
+  background-repeat: no-repeat;
+  background-position: right;
+  margin-top: 40.51px;
+  
+}
+.shopboxtxt3{
+  padding: 47.2px 184.4px 160.11px 31.83px;
+}
+.shopboxtxt3 h2{
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 33.6px;
+  letter-spacing: -0.55px;
+  color: #1A1A1A;
+}
+.xgap{
+  --bs-gutter-x:38.42px!important;
+}
+.shopstore{
+  font-family: "Figtree", sans-serif!important;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 21.95px;
+  letter-spacing: 2.2px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  text-decoration-skip-ink: auto;
+  color: #FFFFFF;
+}
+.carousel-item img{
+  height: 695.88px;
+}
+.shopcontainer{
+  padding: 37.8px 111.3px;
+}
+.productcontainer{
+  padding: 33.6px 67.2px;
+}
+.productheading{
+font-weight: 400;
+font-size: 40px;
+line-height: 100%;
+}
+.productcontainer p{
+font-family: "Figtree", sans-serif!important;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 29.4px;
+letter-spacing: 0%;
+
+}
+.accordion {
+ margin-top: 48px;
+}
+.accordion-item{
+ 
+gap: 10px;
+opacity: 1;
+padding: 26px 30px;
+border-radius: 8px!important;
+border: 1px solid #D9D9D9!important;
+
+margin: 30px 0;
+
+}
+.accordion-item:nth-child(1){
+  margin-top: 0px!important;
+  margin-bottom: 0px!important;
+}
+.accordion-item:nth-child(3){
+  margin-top: 0px!important;
+  margin-bottom: 0px!important;
+}
+.accordion-button{
+  padding: 0px!important;
+  background-color: transparent!important;
+}
+.accordion-button::after {
+  background-image: url("../images/plus.svg")!important;
+  transition: all 0.5s!important;
+  
+}
+
+.accordion-button:not(.collapsed)::after {
+  background-image: url("../images/minus.svg")!important;
+  background-color: transparent!important;
+  box-shadow: none!important;
+  
+}
+
+.accordion-button::after {
+  transition: all 0.5s!important;
+}
+.accordion-button{
+  font-weight: 400!important;
+  font-size: 18px!important;
+  line-height: 130%!important;
+  letter-spacing: 0px!important;
+  color: #1B1139!important;
+  font-family: "Sora", sans-serif!important;
+}
+.accordion-button:focus{
+  box-shadow: none!important;
+}
+/* Filter */
+
+
+ 
+     .btn-check:checked+.btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active {
+  
+    border-color: transparent!important;
+}
+      .btn-group {
+        margin-bottom: 10px;        
+       border-color: transparent;
+      }
+      .btn.checked {
+        background: transparent!important;
+        color: #1A1A1A!important;
+        border-bottom: 3.15px solid rgba(29, 167, 251, 1)!important;
+        font-weight: 400!important;
+        font-size: 18px!important;
+        line-height: 39.9px!important;
+        letter-spacing: -1.05px!important;
+        text-transform: capitalize!important;
+        border-radius: 0px;
+        
+      }
+    .btn-filter{
+        font-weight: 300!important;
+        font-size: 18px!important;
+        line-height: 39.9px!important;
+        letter-spacing: -1.05px!important;
+        text-align: center!important;
+        vertical-align: middle!important;
+        text-transform: capitalize!important;
+        color: #1A1A1A!important;
+    }
+
+      /* Isotope Item Styles */
+      /* --------------------------------------- */
+      .filters {
+        margin-bottom: 20px;
+        border-bottom: 1.05px solid #D9D9D9;
+      }
+      
+    
+     .card{
+      --bs-card-border-width: 0px!important;
+
+     }
+     .img-fluid{
+      width: 100%;
+     }
+     .cardbg{
+      background-color: #353639;
+      padding: 21px 36.75px;
+     }
+     .body-title{
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 39.9px;
+      letter-spacing: -0.52px;
+      text-transform: capitalize;
+      color: #fff!important;
+     }
+     .body-title a{
+      font-family: "Figtree", sans-serif!important;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 30px;
+      color: #1DA7FB;
+     }
+     .faqcontainer{
+      padding: 40px 139px 80px 139px ;
+     }
+     .faqheading{
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 100%;
+     }
+
+     .services{
+      border-top: 1.05px solid #D9D9D9;
+     }
+     .servicescontainer{
+      padding: 67.2px 162.98px;
+     }
+     .servicescontainer h4{
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 22px;
+      color: #2B2B2B;
+     }
+     .servicescontainer p{
+      font-family: "Figtree", sans-serif!important;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 22px;
+      margin-bottom: 0px!important;
+      padding-top: 14.7px;
+     }
+     .main-footer{
+      padding: 62.2px 84px 58.8px 84px;
+      background-color: #1D1D1D;
+      color: #fff;
+     }
+     .footercontainer p{
+      margin-bottom: 0px!important;
+     }
+     .copyright{
+      padding: 12.6px 0;
+      background-color: #1DA7FB;
+     }
+     .copyright p{
+      margin-bottom: 0px!important;
+      font-family: "Figtree", sans-serif!important;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24.25px;
+      color: #FFFFFF;
+     }
+     .info{
+      font-family: "Figtree", sans-serif!important;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24.25px;
+      padding-top: 26.25px;
+      padding-bottom: 33.6px;
+     }
+     .address{
+      font-family: "Figtree", sans-serif!important;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 25.2px;
+      padding-bottom: 16.8px;
+     }
+     .address:last-child{
+      padding-bottom: 0px;
+     }
+     .footer-heading{
+      font-family: "Heebo", sans-serif!important;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 26px;
+      margin-bottom: 0px!important;
+     }
+     .footercontainer ul{
+      padding-left: 0px!important;
+      margin-top: 18.9px;
+     }
+     .footerul li {
+          list-style-type: none;
+          padding-bottom: 17.85px;
+     }
+     .footerul li a {
+          text-decoration: none;
+          font-family: "Figtree", sans-serif!important;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          color: #fff;
+     }
+     .payment{
+          text-decoration: none;
+          font-family: "Figtree", sans-serif!important;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24.25px;
+          color: #fff;
+          margin-top: 18.9px;
+          padding-bottom: 17.85px;
+     }
+     .social-icon{
+      padding-top: 25.2px;
+     }
+     .social-icon img{
+      margin-right: 15.75px;
+     }
+     .reviewcontainer{
+      padding: 28.35px 84px;
+     }
+ @media screen and (max-width: 767px) {
+  .navbar-nav li:nth-child(1) .nav-link {
+    padding-left:0px !important;
+}
+   .container-small {
+    padding: 0 32px;
+}
+.bannertxt{
+    background: url(../images/banner-bg-imgs/bannertxtmobile.png);
+    margin: 0 auto;
+    width: 294.65px;
+    height: 252px;
+    position: relative;
+}
+.tabletimg {
+    position: absolute;
+    width: 58.61px;
+    height: 76.32px;
+    top: 20%;
+    left: 95%;
+}
+.banner {
+    font-family: "Figtree", sans-serif !important;
+    height: auto;
+    text-transform: uppercase;
+    background: url(../images/banner-bg-imgs/Vaccine-mobile.png) left top 5.53px no-repeat, url(../images/banner-bg-imgs/mask-mobile.png) left top 213.49px no-repeat, url(../images/banner-bg-imgs/Medicine-mobile.png) right top 316.1px no-repeat;
+}
+.btnshop, .btnabout{
+font-size: 16px!important;
+line-height: 12.29px!important;
+letter-spacing: 1.23px!important;
+}
+.btnshop {
+    background-color: #1DA7FB !important;
+    padding: 21.5px 24.59px !important;
+    border-radius: 3.07px !important;
+    color: #fff !important;
+    margin-bottom: 16px;
+    margin-top: 14px;
+}
+.btnabout {
+    border: 0.61px solid #353639 !important;
+    border-radius: 3.07px !important;
+    padding: 21.5px 24.59px !important;
+    margin-left: 0px !important;
+}
+.bannercontent {
+    padding: 73.59px 0;
+}
+.navbar-collapse{
+  margin-top: 30px;
+}
+.feature{
+  height: auto;
+}
+.box {
+    border-bottom: 1px solid #fff;
+    height: auto;
+    padding: 23.17px 32px 23.17px 32px !important;
+    gap: 5.79px;
+}
+.box:nth-child(3) {
+    padding: 23.17px 32px 23.17px 32px !important;
+}
+.box h2{
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20.96px;
+  letter-spacing: -0.58px;
+}
+.box p{
+  line-height: 22px;
+  margin-bottom: 0px;
+}
+.iconcontent {
+    display: block;
+    text-align: center;
+}
+.heading{
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.58px;
+  text-align: center;
+}
+.icon{
+  padding-right: 0px;
+}
+.review {
+    padding: 18.5px 0px !important;
+    border-bottom: 1.05px solid #D9D9D9;
+}
+.imgcontainer{
+  margin-top: 32px;
+}
+.shopcontainer {
+    padding: 24px 32px;
+}
+.carousel-inner{
+  margin-bottom: 10.5px;
+}
+.shopboxone {
+    background-color: #F3F5F5;
+    background-image: url(../images/stethoscopes-mobile.png);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+.shopboxtxt {
+    padding: 181.2px 0 39.2px 30px;
+}
+.shopboxtxt p{
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: -1.25px;
+}
+.shopboxtxt h2{
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.63px;
+}
+.visitstore{
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.09px;
+  letter-spacing: 2.51px;
+}
+.shopboxtwo{
+  margin-top: 16px;
+}
+.shopboxtxt2 h2{
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.56px;
+}
+.shopboxtxt3 {
+    padding: 49px 114px 194px 32px;
+}
+.shopboxthree{
+  margin-top: 16px;
+  background-image: url(../images/medical-supplies-mobile.png);
+}
+.shopboxtxt3 h2{
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.57px;
+}
+.carousel-item img{
+  height: auto;
+}
+.productheading{
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 39.9px;
+  letter-spacing: -1.05px;
+}
+.productcontainer {
+    padding: 32px 27px;
+}
+.faqheading{
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 39.9px;
+  letter-spacing: -1.05px;
+  margin-bottom: 0px;
+}
+.faqcontainer {
+    padding: 32px 19px 0 19px;
+}
+.accordion{
+  margin: 32px 40px 48px 40px!important;
+}
+.servicescontainer{
+  padding: 38px 32px;
+}
+.servicescontainer p{
+  padding-top: 8px;
+}
+.servicescontainer h4{
+  margin-bottom: 0px!important;
+}
+.main-footer {
+    padding: 40px 32px;
+}
+ }
+
+ @media (min-width: 768px) and (max-width: 1024px) {
+  .bannertxt {
+    background: url(../images/banner-bg-imgs/bannertxtab.png);
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    width:408.13px;
+    height: 366px;
+    position: relative;
+}
+.tabletimg {
+    position: absolute;
+    width: 91.58px;
+    height: 119.24px;
+    top: 21%;
+    left: 78%;
+}
+.banner {
+    font-family: "Figtree", sans-serif !important;
+    height: auto;
+    text-transform: uppercase;
+    background: url(../images/banner-bg-imgs/vaccine-tab.png) left top 30.35px no-repeat, url(../images/banner-bg-imgs/mask-tab.png) left top 213.69px no-repeat, url(../images/banner-bg-imgs/medicine-tab.png) right top 272.69px no-repeat;
+}
+.bannercontent {
+    padding: 39.9px 0;
+}
+.btnshop {
+    background-color: #1DA7FB !important;
+    padding: 9.22px 24.59px !important;
+    border-radius: 3.07px !important;
+    color: #fff !important;
+}
+.btnabout {
+    border: 1.05px solid #353639 !important;
+    border-radius:3.07px !important;
+    padding: 9.22px 24.59px !important;
+    margin-left: 16px !important;
+}
+.feature{
+  height: auto;
+}
+.box h2{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20.96px;
+  letter-spacing: -0.58px;
+}
+.box p{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+}
+.box {
+    border-right: 2.1px solid #fff;
+    height: auto;
+    padding: 23.17px 32px!important;
+    gap: 5.79px;
+}
+.box:nth-child(3){
+  padding: 23.17px 32px!important;
+  gap: 5.79px;
+}
+.heading {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19.9px;
+  margin-bottom: 0px !important;
+}
+.reviewcontainer{
+      padding: 15.68px 32px;
+     }
+     .shopcontainer {
+    padding: 37.8px 32px;
+}
+.shopboxone {
+    background-image: url(../images/stethoscopes-tab.png);
+}
+.shopboxtwo {
+    background-image: url(../images/thermometers-tab.png);
+    margin-top: 16px;
+}
+.shopboxthree {
+    background-image: url(../images/medical-supplies-tab.png);
+    margin-top: 16px;
+}
+.shopboxtxt{
+  padding: 48.39px 0 40.03px 28.23px;
+}
+.shopboxtxt p{
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.54px;
+  letter-spacing: -0.67px;
+}
+.shopboxtxt h2 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24.43px;
+  letter-spacing: -0.34px;
+}
+.carousel-item img{
+  height: 444px;
+}
+.shopboxtxt2{
+  padding: 112.17px 14.37px 24.27px 69.8px;
+}
+.shopboxtxt2 h2{
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.34px;
+  text-align: right;
+}
+.shopboxtxt3 {
+    padding: 29.42px 114.96px 83.02px 19.84px;
+}
+.shopboxtxt3 h2{
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.34px;
+}
+.body-title{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 33.17px;
+  letter-spacing: -0.44px;
+  text-align: center;
+}
+.body-title a{
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24.94px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.servicescontainer {
+    padding: 67.2px 32px;
+}
+.servicescontainer img{
+  width: 40px;
+}
+.servicescontainer p{
+  padding-top: 8px;
+}
+.servicescontainer h4{
+  margin-bottom: 0px;
+}
+}
